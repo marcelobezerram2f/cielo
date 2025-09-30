@@ -1,0 +1,38 @@
+{
+    "config": {
+        "secure-https":false,
+        "allow-plugins": {
+            "elendev/composer-push": true
+        }
+    },
+    "name": "criarenet/cielo",
+    "description": "Camada de pagamento por cartão de crédito utilizando API e-commerce Oficial Cielo",
+    "type": "composer",
+    "require": {
+        "php": ">=7.4"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Criarenet\\Cielo\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Marcelo Bezerra",
+            "email": "marcelo.bezerra@criarenet.com"
+        }
+    ],
+   
+    "extra": {
+        
+        "nexus-push": [{
+            "name": "prod",
+            "url": "https://nexus.durand.com.br/repository/composer/",
+            "username": "criarenet.marcelo",
+            "password": "wMd{qzYjWPxjkdKr",
+            "secure-https":false
+
+        }]
+    }
+}
